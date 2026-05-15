@@ -1,6 +1,7 @@
 Metrics API Server
 
 **Install Metrics API Server**
+
 kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
 
 **Edit Metrics Server Deployment (Important for Kind)**
